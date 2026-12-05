@@ -1,0 +1,40 @@
+{
+  "organisation": "Adventure Works",
+  "review": "2026-12-04 17:00:00",
+  "sla_hours": {
+    "1": 4,
+    "2": 24,
+    "3": 120,
+    "4": 240
+  },
+  "age_bands": [
+    7,
+    30,
+    90
+  ],
+  "flow_weeks": 12,
+  "growth_weeks": 4,
+  "growth_red_pct": 10.0,
+  "ageing_amber_pct": 25.0,
+  "ageing_red_pct": 40.0,
+  "old_days": 90,
+  "no_update_days": 7,
+  "hold_days": 10,
+  "unassigned_hours": 24,
+  "bounce": 3,
+  "bounce_min": 10,
+  "reopen_pct": 8.0,
+  "reopen_min": 20,
+  "repeat_incidents": 15,
+  "spike_factor": 2.0,
+  "repeat_requests": 40,
+  "load_factor": 1.6,
+  "score_amber": 85.0,
+  "score_red": 70.0,
+  "previous_score": 41.0,
+  "owners": {
+    "desk": "Service desk lead",
+    "itsm": "ITSM process owner",
+    "problem": "Problem manager"
+  }
+}
